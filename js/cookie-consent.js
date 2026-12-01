@@ -48,14 +48,16 @@
       ? '/' + pathParts[0] + '/'
       : '/';
     const privacyHref = basePath + 'privacy-policy.html';
+    const contactHref = basePath + 'index.html#contact';
 
     const wrapper = document.createElement('div');
     wrapper.id = 'cookiePopup';
     wrapper.className = 'cookie-popup show';
     wrapper.setAttribute('role', 'dialog');
+    wrapper.setAttribute('aria-modal', 'false');
     wrapper.setAttribute('aria-live', 'polite');
     wrapper.setAttribute('aria-label', 'Cookie preferences');
-    wrapper.innerHTML = '<div class="cookie-inner"><p>We use cookies to improve your experience. You can accept or reject analytics cookies.</p><div class="cookie-actions"><button id="acceptCookie" type="button" class="btn-accept">Accept</button><button id="rejectCookie" type="button" class="btn-reject">Reject</button><a href="' + privacyHref + '" class="cookie-link">Privacy policy</a></div></div>';
+    wrapper.innerHTML = '<div class="cookie-inner"><p>We use cookies to improve your experience. You can accept or reject optional analytics cookies.</p><div class="cookie-actions"><button id="acceptCookie" type="button" class="btn-accept">Accept</button><button id="rejectCookie" type="button" class="btn-reject">Reject</button></div><div class="cookie-links"><a href="' + privacyHref + '" class="cookie-link">Privacy Policy</a><a href="' + contactHref + '" class="cookie-link">Contact Us</a></div></div>';
     document.body.appendChild(wrapper);
 
     document.getElementById('acceptCookie')?.addEventListener('click', function () {
