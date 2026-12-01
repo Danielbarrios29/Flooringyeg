@@ -1754,6 +1754,60 @@ body, h1, h2, h3, p, a {
 .recommended-cta { margin-top: 14px; }
 .recommended-cta .cta-button { padding: 16px 32px; font-size: 1rem; }
 
+/* --- Plumbing advertising banners --- */
+.plumbing-banner-section {
+	width: min(1400px, calc(100% - 32px));
+	margin-left: auto;
+	margin-right: auto;
+	padding: 0 8px;
+	text-align: center;
+}
+
+.plumbing-banner-top {
+	margin-top: 18px;
+	margin-bottom: 24px;
+}
+
+.plumbing-banner-bottom {
+	margin-top: 24px;
+	margin-bottom: 24px;
+}
+
+.plumbing-banner-link {
+	display: inline-block;
+	line-height: 0;
+	max-width: 100%;
+}
+
+.plumbing-banner-link img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto;
+	border-radius: 8px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.plumbing-banner-top .plumbing-banner-link {
+	width: min(728px, 100%);
+}
+
+.plumbing-banner-bottom .plumbing-banner-link-square {
+	width: min(250px, 100%);
+}
+
+@media (max-width: 768px) {
+	.plumbing-banner-top {
+		margin-top: 14px;
+		margin-bottom: 18px;
+	}
+
+	.plumbing-banner-bottom {
+		margin-top: 20px;
+		margin-bottom: 20px;
+	}
+}
+
 /* --- Partner plumbing promo --- */
 .partner-promo-section {
 	padding: 8px 20px 76px;
