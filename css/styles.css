@@ -2074,3 +2074,43 @@ body, h1, h2, h3, p, a {
 	}
 }
 
+/* --- Favorite Picnic Spot Section --- */
+.picnic-spot-section {
+	padding: 0 0 56px;
+}
+
+.picnic-spot-card {
+	width: min(1400px, calc(100% - 32px));
+	margin: 0 auto;
+	background: linear-gradient(180deg, #fff 0%, #f9f5f1 100%);
+	border-radius: 22px;
+	padding: 34px 26px;
+	box-shadow: var(--shadow-soft);
+	border: 1px solid rgba(106,71,50,0.12);
+	border-top: 5px solid var(--wood);
+}
+
+.picnic-spot-card h2 {
+	margin: 0 0 16px;
+	font-size: clamp(2rem, 3vw, 2.6rem);
+	color: #4d2e1a;
+}
+
+.picnic-spot-card p {
+	margin: 0 0 14px;
+	line-height: 1.9;
+	color: #3b2f2a;
+}
+
+.picnic-spot-source {
+	margin: 4px 0 0;
+	font-weight: 600;
+	color: #6b4423;
+}
+
+@media (max-width: 700px) {
+	.picnic-spot-card {
+		padding: 26px 18px;
+	}
+}
+
